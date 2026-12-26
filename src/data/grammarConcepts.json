@@ -1,0 +1,666 @@
+[
+  {
+    "id": 1,
+    "slug": "subject-verb-agreement",
+    "topic": "Subject-Verb Agreement",
+    "questionCount": 80,
+    "sampleQuestionIds": [
+      2,
+      6,
+      10,
+      13,
+      15,
+      16,
+      17,
+      25,
+      28,
+      29,
+      32,
+      37
+    ],
+    "subTopics": [
+      "Additive Phrases (Along with / As well as)",
+      "Collective & Special Nouns",
+      "Distributive Pronouns & 'One of' Structure",
+      "Neither...nor / Either...or (Rule of Proximity)",
+      "Noun Clause as Singular Subject",
+      "Singular/Plural Subject-Verb Matching",
+      "The number of vs. A number of"
+    ],
+    "simpleExplanation": "A finite verb must always agree with its true grammatical subject in number and person, ignoring intervening prepositional phrases or parenthetical clauses.",
+    "structure": "Singular Subject → Singular Verb (V1+s/es, is, was, has) | Plural Subject → Plural Verb (V1, are, were, have)",
+    "exceptions": "With 'Neither...nor' and 'Either...or', match the verb to the CLOSEST subject (Rule of Proximity). 'A number of' takes plural; 'The number of' takes singular.",
+    "examples": [
+      "The quality of the mangoes was (not were) excellent.",
+      "Neither the manager nor the employees were informed.",
+      "The committee has submitted its unanimous report."
+    ],
+    "commonTrap": "SSC places a plural noun right before the verb (e.g., 'The list of candidates WERE') to trick your ear into accepting a plural verb.",
+    "memoryTrick": "S-S-S Rule: Singular Subject takes verb ending in 'S' (e.g., He runs, It has, The list was).",
+    "examTip": "SSC Shortcut: Cross out everything between commas and every 'of/with/along with/including' phrase to spot the real head subject instantly.",
+    "relatedTopics": [
+      "Noun",
+      "Pronouns"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "tenses",
+    "topic": "Tenses",
+    "questionCount": 101,
+    "sampleQuestionIds": [
+      19,
+      49,
+      98,
+      104,
+      108,
+      109,
+      111,
+      112,
+      114,
+      115,
+      116,
+      122
+    ],
+    "subTopics": [
+      "'It is high time' + Simple Past",
+      "Future & Future Perfect Tenses",
+      "Past Perfect + Simple Past Sequence",
+      "Since vs. For (Perfect Continuous Tense)",
+      "Stative Verbs (No Continuous -ing Form)",
+      "Tense Consistency & Time Markers"
+    ],
+    "simpleExplanation": "Verb tenses must match both the time markers in the sentence (yesterday, since, by the time, usually) and the logical sequence of events.",
+    "structure": "Past Perfect (had + V3) for 1st past action + Simple Past (V2) for 2nd past action | Since/For + Perfect Continuous",
+    "exceptions": "Stative verbs (know, believe, understand, resemble, own) resist continuous (-ing) forms. Universal truths and proverbs stay in Simple Present even in past indirect speech.",
+    "examples": [
+      "The train had left before we reached the station.",
+      "She has been living in Mumbai for five years.",
+      "It is high time you started revising seriously."
+    ],
+    "commonTrap": "Using 'is/am/are + V-ing' with 'since/for' instead of 'has/have been + V-ing', or using Present tense after 'It is high time'.",
+    "memoryTrick": "P-S-P: Point of time = Since (2020, Monday); Period of time = For (5 years, 2 hours).",
+    "examTip": "SSC Shortcut: Spot time-anchor words first — 'yesterday/ago/last' ALWAYS demand Simple Past (V2), never Present Perfect (has/have + V3).",
+    "relatedTopics": [
+      "Verb",
+      "Conditional Sentences"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "articles",
+    "topic": "Articles",
+    "questionCount": 119,
+    "sampleQuestionIds": [
+      50,
+      85,
+      86,
+      90,
+      100,
+      110,
+      130,
+      152,
+      171,
+      175,
+      190,
+      246
+    ],
+    "subTopics": [
+      "Definite Article ('The') Usage",
+      "General Article Usage",
+      "Indefinite Articles (A vs. An — Sound Rule)",
+      "Zero Article (Omission of Articles)"
+    ],
+    "simpleExplanation": "Use 'a/an' for non-specific singular countable nouns based on initial SOUND (not spelling), 'the' for specific/unique nouns and superlatives, and zero article for general uncountable/abstract/material nouns.",
+    "structure": "a + consonant sound | an + vowel sound | the + specific noun / superlative / rivers / mountain ranges / holy books",
+    "exceptions": "Use 'the' before mountain RANGES (the Himalayas) but NOT individual peaks (Mount Everest). Omit 'the' before languages, meals (unless specific), diseases, and 'by + transport' (by train).",
+    "examples": [
+      "He lodged an FIR at the nearest police station.",
+      "The Himalayas lie to the north of India.",
+      "Gold is a precious metal (no 'the' before Gold)."
+    ],
+    "commonTrap": "Putting 'a/an' before uncountable nouns like 'an information', 'a furniture', 'a good advice', or forgetting 'the' before superlatives.",
+    "memoryTrick": "SOUND over SPELLING for A/An; SPECIFIC over GENERAL for The.",
+    "examTip": "SSC Shortcut: Always pronounce the word aloud in your head — 'an FIR', 'an honest man', 'an M.A.' (vowel sound) vs. 'a university', 'a unique idea' (yoo- consonant sound).",
+    "relatedTopics": [
+      "Noun",
+      "Adjectives and Adverbs"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "prepositions",
+    "topic": "Prepositions",
+    "questionCount": 83,
+    "sampleQuestionIds": [
+      33,
+      35,
+      42,
+      58,
+      63,
+      69,
+      72,
+      83,
+      84,
+      93,
+      94,
+      103
+    ],
+    "subTopics": [
+      "Fixed & Contextual Prepositions",
+      "Omission of Superfluous Prepositions",
+      "Phrasal Verbs"
+    ],
+    "simpleExplanation": "Prepositions show precise spatial, temporal, or logical relationships; many English verbs and adjectives take fixed prepositions or phrasal particles, while certain transitive verbs reject prepositions completely.",
+    "structure": "Fixed Pair (Verb/Adj + Exact Preposition) | Transitive Verb (discuss, emphasize, resemble, comprise, explain) + Direct Object (NO preposition)",
+    "exceptions": "'Marry' takes NO preposition in active voice ('She married a doctor'), but takes 'to' in passive voice ('She is married to a doctor'). 'Agree with' a person, 'agree to' a proposal.",
+    "examples": [
+      "The committee discussed the proposal (not discussed about).",
+      "She is proficient in detecting errors (not proficient for).",
+      "He could not cope with the pressure (not cope up with)."
+    ],
+    "commonTrap": "Using Hindi-to-English literal translations like 'married with', 'angry upon', 'cope up with', 'discuss about', or 'comprises of'.",
+    "memoryTrick": "D-E-R-C-A: Discuss, Emphasize, Resemble, Comprise, Approach — Direct object, no extra preposition!",
+    "examTip": "SSC Shortcut: Memorize the 'Zero-Preposition Transitive Squad' — Discuss, Describe, Emphasize, Explain, Resemble, Comprise, Approach, Order, Marry (active) NEVER take a preposition directly after them.",
+    "relatedTopics": [
+      "Verb",
+      "Miscellaneous"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "pronouns",
+    "topic": "Pronouns",
+    "questionCount": 15,
+    "sampleQuestionIds": [
+      36,
+      54,
+      66,
+      125,
+      159,
+      241,
+      248,
+      257,
+      308,
+      315,
+      331,
+      414
+    ],
+    "subTopics": [
+      "Pronoun Case, Order (231) & Possessives",
+      "Relative Pronouns (Who / Whom / Which / That)"
+    ],
+    "simpleExplanation": "Pronouns must agree with their antecedents in number, gender, and person, and must use the correct case (subjective as subject, objective after verbs/prepositions, possessive before nouns).",
+    "structure": "Positive Pronoun Order: 2-3-1 (You, he and I) | Negative/Confession Order: 1-2-3 (I, you and he) | One → One's",
+    "exceptions": "After 'than' or 'as...as', match the case of the pronoun to what is being compared ('He is as concerned as I [am]'). After prepositions like 'between' or 'like', always use objective case ('between you and me').",
+    "examples": [
+      "One must keep one's promises.",
+      "You, she and I have worked together for years.",
+      "The tree is famous for its sprawling branches."
+    ],
+    "commonTrap": "Confusing 'its' (possessive) with 'it's' (it is), using 'whom' for things instead of 'which', or starting a sentence with a reflexive pronoun ('Myself/Ourselves').",
+    "memoryTrick": "Good news = 231 (You, he & I); Confession/Guilt = 123 (I, you & he).",
+    "examTip": "SSC Shortcut: Whenever a sentence starts with 'One' (indefinite), scan the entire sentence for 'his/her' — it MUST be 'one's'!",
+    "relatedTopics": [
+      "Subject-Verb Agreement",
+      "Noun"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "conjunctions",
+    "topic": "Conjunctions",
+    "questionCount": 17,
+    "sampleQuestionIds": [
+      11,
+      18,
+      27,
+      39,
+      60,
+      78,
+      96,
+      177,
+      337,
+      411,
+      459,
+      475
+    ],
+    "subTopics": [
+      "Correlative Conjunction Pairs",
+      "Negative Adverb Inversion (Seldom / Hardly / No sooner)"
+    ],
+    "simpleExplanation": "Conjunctions connect clauses and phrases logically; correlative pairs are strictly fixed, and negative/restrictive adverbs at the start of a sentence trigger subject-verb inversion.",
+    "structure": "Hardly/Scarcely/Barely + had + Sub + V3 ... when | No sooner + had/did + Sub ... than | Lest ... should (no 'not')",
+    "exceptions": "'Unless', 'until', and 'lest' are already negative — never add 'not' in their clause. 'Seldom if ever' (correct) vs. 'Seldom if never' (wrong).",
+    "examples": [
+      "Hardly had he left when the guests arrived.",
+      "Seldom do we realize how fortunate we are.",
+      "Hold my hand lest you should get lost."
+    ],
+    "commonTrap": "Forgetting inversion when a sentence starts with 'Seldom', 'Hardly', or 'No sooner' (e.g., 'No sooner he had arrived' → 'No sooner had he arrived').",
+    "memoryTrick": "HSB-W (Hardly/Scarcely/Barely → When) | NS-T (No Sooner → Than).",
+    "examTip": "SSC Shortcut: Check the pair FIRST! 'Hardly/Scarcely/Barely' ALWAYS pair with 'when' (never 'than/then'); 'No sooner' ALWAYS pairs with 'than' (never 'when/then').",
+    "relatedTopics": [
+      "Parallelism",
+      "Modifiers"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "adjectives-and-adverbs",
+    "topic": "Adjectives and Adverbs",
+    "questionCount": 48,
+    "sampleQuestionIds": [
+      41,
+      47,
+      89,
+      182,
+      186,
+      252,
+      268,
+      288,
+      293,
+      295,
+      303,
+      305
+    ],
+    "subTopics": [
+      "Adjective vs. Adverb Confusion",
+      "Special Adverbs (Enough / Too / Very / Late vs Lately)"
+    ],
+    "simpleExplanation": "Adjectives modify nouns and follow linking/stative verbs (taste, feel, become, look), whereas adverbs modify verbs, adjectives, and other adverbs.",
+    "structure": "Action Verb + Adverb (-ly) | Linking/Stative Verb + Adjective | Adjective + Enough | Enough + Noun",
+    "exceptions": "'Fast', 'hard', and 'late' act as adverbs without '-ly' ('fastly' is NOT a word; 'lately' means recently, 'hardly' means barely). Absolute adjectives like 'unique', 'perfect', 'round' do not take 'more/most/quite'.",
+    "examples": [
+      "He drives very recklessly on the highway.",
+      "The honey tasted sweet (not sweetly).",
+      "She is wise enough to avoid the argument."
+    ],
+    "commonTrap": "Using adjectives to modify verbs ('drives reckless', 'speaks soft') or using adverbs after sensory verbs ('tasted sweetly' → 'tasted sweet').",
+    "memoryTrick": "Adj + Enough (Big Enough); Enough + Noun (Enough Time).",
+    "examTip": "SSC Shortcut: Watch 'enough'! It comes AFTER an adjective ('wise enough', 'big enough') but BEFORE a noun ('enough experience').",
+    "relatedTopics": [
+      "Comparison",
+      "Modifiers"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "noun",
+    "topic": "Noun",
+    "questionCount": 34,
+    "sampleQuestionIds": [
+      24,
+      31,
+      44,
+      51,
+      62,
+      74,
+      75,
+      82,
+      87,
+      88,
+      91,
+      97
+    ],
+    "subTopics": [
+      "Singular/Plural Noun Forms & Usage",
+      "Uncountable Nouns (No Plural / No 'a/an')"
+    ],
+    "simpleExplanation": "Nouns must be used in their correct countable/uncountable and singular/plural forms; uncountable nouns never take '-s/-es' or 'a/an' and always take singular verbs.",
+    "structure": "Uncountable Noun (Information, Furniture, Luggage, Equipment, Scenery, Advice, Poetry) → Always Singular (No -s, No a/an)",
+    "exceptions": "'Police', 'cattle', 'people' look singular but are always PLURAL. 'News', 'mathematics', 'physics' end in '-s' but are SINGULAR. 'Fish' is plural for same species; 'fishes' is for multiple species.",
+    "examples": [
+      "A large amount of equipment was delivered.",
+      "The police have arrested the culprit.",
+      "The news is too good to be true."
+    ],
+    "commonTrap": "Using 'many' with uncountable nouns ('many confusions' → 'much confusion') or singular noun after 'one of the' ('one of the best dancer' → 'dancers').",
+    "memoryTrick": "IF-SLAP-E: Information, Furniture, Scenery, Luggage, Advice, Poetry, Equipment — NEVER pluralize!",
+    "examTip": "SSC Shortcut: Spot 'informations', 'furnitures', 'luggages', 'equipments', 'sceneries', 'poetries', or 'peoples' — instant error 99% of the time!",
+    "relatedTopics": [
+      "Articles",
+      "Subject-Verb Agreement"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "verb",
+    "topic": "Verb",
+    "questionCount": 41,
+    "sampleQuestionIds": [
+      1,
+      3,
+      4,
+      8,
+      12,
+      22,
+      23,
+      38,
+      45,
+      48,
+      53,
+      61
+    ],
+    "subTopics": [
+      "Confusing Verbs & Verb Forms",
+      "Modal Verbs + Base Form (V1)",
+      "Question Tags",
+      "Subjunctive Mood (Insist / Recommend / Suggest)"
+    ],
+    "simpleExplanation": "Verbs must match their auxiliary/modal requirements, transitive/intransitive meanings, and mood (especially the mandative subjunctive after verbs of recommendation or demand).",
+    "structure": "Modal (will/shall/can/may/would/should) + V1 | Do/Does/Did + V1 | Recommend/Insist/Suggest + that + Sub + Base Verb (V1 / be + V3)",
+    "exceptions": "Confusing pairs: 'Rise' (intransitive: sun rises) vs. 'Raise' (transitive: raise concerns); 'Hanged' (executed) vs. 'Hung' (objects); 'Drown' (living beings) vs. 'Sink' (ships/objects).",
+    "examples": [
+      "Hardly did the manager know about the protest.",
+      "The committee insisted that each member provide a report.",
+      "The ship sank in the sea (not drowned)."
+    ],
+    "commonTrap": "Using V2 or V-s after 'did' or modals, or confusing 'rise/raise' and 'hung/hanged'.",
+    "memoryTrick": "DID + V1 (Never 'did knew' or 'did took'); MODAL + V1 (Never 'shall submits' or 'will replaced').",
+    "examTip": "SSC Shortcut: After 'insist/recommend/suggest/demand + that', ALWAYS use the bare base verb (no '-s', no 'is/are') — e.g., 'recommended that the proposal BE reviewed'.",
+    "relatedTopics": [
+      "Tenses",
+      "Subject-Verb Agreement"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "modifiers",
+    "topic": "Modifiers",
+    "questionCount": 2,
+    "sampleQuestionIds": [
+      67,
+      580
+    ],
+    "subTopics": [
+      "Placement of Modifiers & Adverbs of Frequency"
+    ],
+    "simpleExplanation": "Modifiers (phrases, clauses, and adverbs) must be placed right next to the word they modify so the sentence stays clear and unambiguous.",
+    "structure": "Helping Verb + Adverb of Frequency (always/seldom/ever) + Main Verb | Modifier placed adjacent to target noun",
+    "exceptions": "When a participial modifier starts a sentence ('While collecting supplies...'), the subject immediately following the comma MUST be the doer of that action.",
+    "examples": [
+      "He was seldom consulted by his colleagues.",
+      "It is a reasonably cheap restaurant.",
+      "The volunteers served sandwiches on paper plates to the children."
+    ],
+    "commonTrap": "Misplaced prepositional phrases ('served sandwiches to hungry children on paper plates') or adverbs placed after the main verb ('was consulted seldom').",
+    "memoryTrick": "Keep modifiers glued to what they describe — never leave them dangling!",
+    "examTip": "SSC Shortcut: Check the position of 'seldom/ever/always/reasonably' — adverbs of frequency sit AFTER 'be/have/modals' and BEFORE the main verb.",
+    "relatedTopics": [
+      "Adjectives and Adverbs",
+      "Participles"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "parallelism",
+    "topic": "Parallelism",
+    "questionCount": 11,
+    "sampleQuestionIds": [
+      5,
+      7,
+      9,
+      21,
+      30,
+      59,
+      65,
+      77,
+      146,
+      224,
+      606
+    ],
+    "subTopics": [
+      "Correlative Conjunction Parallelism",
+      "List & Verb Form Parallelism"
+    ],
+    "simpleExplanation": "Items joined in a list or by coordinating/correlative conjunctions (and, or, not only...but also, both...and) must share the exact same grammatical form.",
+    "structure": "Gerund + Gerund + Gerund | Infinitive + Infinitive | Not only + [Form X] + but also + [Form X]",
+    "exceptions": "In 'to both preserve and promote', a single 'to' governs both bare infinitives cleanly without repeating 'to'.",
+    "examples": [
+      "She enjoys reading novels, listening to music, and painting landscapes.",
+      "The plan was not only innovative but also thoroughly tested.",
+      "Her presentation lacked structure and coherence."
+    ],
+    "commonTrap": "Mixing gerunds with infinitives ('reading, listening, and to paint') or adding an extra preposition/subject after 'but also' ('not only her dedication but also for her ideas').",
+    "memoryTrick": "Mirror Rule: What appears on the left of 'and / but also' must mirror the right.",
+    "examTip": "SSC Shortcut: Draw an invisible bracket after 'not only' and after 'but also' — the grammatical type inside both brackets MUST match identically!",
+    "relatedTopics": [
+      "Conjunctions",
+      "Gerund and Infinitive"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "conditional-sentences",
+    "topic": "Conditional Sentences",
+    "questionCount": 12,
+    "sampleQuestionIds": [
+      20,
+      145,
+      339,
+      372,
+      425,
+      443,
+      516,
+      522,
+      567,
+      572,
+      616,
+      674
+    ],
+    "subTopics": [
+      "First Conditional (If + Present / Will + V1)",
+      "Second / Subjunctive Conditional (If + Were)",
+      "Third Conditional (Had + V3 / Would have + V3)"
+    ],
+    "simpleExplanation": "Conditional sentences follow strict tense pairings between the 'If-clause' (condition) and the main clause (result) across Zero, First, Second, and Third conditionals.",
+    "structure": "Type 1: If + V1 → will + V1 | Type 2: If + V2/were → would + V1 | Type 3: If/Had + Sub + V3 → would have + V3",
+    "exceptions": "Inverted Type 3 drops 'if' and starts with 'Had': 'Had she known about the danger, she would have taken precautions.'",
+    "examples": [
+      "If you work hard, you will secure good marks.",
+      "If I were a clown, I would make everyone smile.",
+      "Had they understood the risks, they would not have invested."
+    ],
+    "commonTrap": "Writing 'If he had paid attention, he had not missed' instead of 'would not have missed', or 'If I was a bird' instead of 'If I were'.",
+    "memoryTrick": "1-2-3 Ladder: Present→Will | Past→Would | Past Perfect→Would Have.",
+    "examTip": "SSC Shortcut: NEVER put 'will/would' inside the 'If/When/Until' clause! And in Type 3, NEVER put 'had + V3' in BOTH clauses — the result clause must be 'would have + V3'.",
+    "relatedTopics": [
+      "Tenses",
+      "Verb"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "gerund-and-infinitive",
+    "topic": "Gerund and Infinitive",
+    "questionCount": 18,
+    "sampleQuestionIds": [
+      14,
+      57,
+      64,
+      124,
+      157,
+      181,
+      185,
+      200,
+      220,
+      233,
+      428,
+      439
+    ],
+    "subTopics": [
+      "Bare Infinitive (Without 'to')",
+      "Gerund (V-ing) after Prepositions & Phrases",
+      "To-Infinitive (to + V1) Structure"
+    ],
+    "simpleExplanation": "Certain verbs and expressions strictly require a Gerund (V-ing), others require a To-Infinitive (to + V1), and causative/perception verbs require a Bare Infinitive (V1 without 'to').",
+    "structure": "Preposition + V-ing | Look forward to / Committed to + V-ing | Let / Make / See / Watch + Object + V1 (no 'to')",
+    "exceptions": "After 'know/learn' for skills, use 'how to + V1' ('know how to swim'). Verbs like 'prevent/prohibit' take 'from + V-ing'.",
+    "examples": [
+      "We are looking forward to hearing from you.",
+      "The library rules don't let students take more than two books.",
+      "She prevented me from entering the hall."
+    ],
+    "commonTrap": "Writing 'to discussing' (to + V-ing where infinitive is needed) or 'let students to take' (adding 'to' after 'let/make').",
+    "memoryTrick": "Preposition + ING (except regular infinitive 'to + V1').",
+    "examTip": "SSC Shortcut: Whenever 'to' acts as a PREPOSITION (look forward to, accustomed to, committed to, addicted to), it takes V-ing — NOT V1!",
+    "relatedTopics": [
+      "Verb",
+      "Prepositions"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "participles",
+    "topic": "Participles",
+    "questionCount": 10,
+    "sampleQuestionIds": [
+      143,
+      162,
+      227,
+      230,
+      237,
+      352,
+      477,
+      589,
+      639,
+      663
+    ],
+    "subTopics": [
+      "Present (-ing) vs. Past (V3) Participles"
+    ],
+    "simpleExplanation": "Present participles (V-ing) express active/ongoing qualities, while past participles (V3) express passive/completed states; a participle alone cannot serve as the finite main verb of a clause.",
+    "structure": "Active/Ongoing Modifier = V-ing | Passive/Completed Modifier = V3 | Main Clause MUST have a finite verb",
+    "exceptions": "Adjectives of emotion: '-ing' describes the cause ('amusing story'), '-ed' describes the person's feeling ('Rashmi was amused').",
+    "examples": [
+      "The investigation conducted by the team yielded results.",
+      "A discovery was made in a deserted quarry.",
+      "Rashmi was quite amused when she heard the news."
+    ],
+    "commonTrap": "Using V-ing as a standalone main verb without a helping verb ('George handing the hairpin' → 'George handed').",
+    "memoryTrick": "DOER = -ING | RECEIVER = -ED/V3.",
+    "examTip": "SSC Shortcut: Ask 'Is the noun DOING the action (V-ing) or RECEIVING the action (V3)?' A quarry doesn't desert things — it is 'a deserted quarry'!",
+    "relatedTopics": [
+      "Verb",
+      "Modifiers"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "comparison",
+    "topic": "Comparison",
+    "questionCount": 30,
+    "sampleQuestionIds": [
+      80,
+      101,
+      105,
+      106,
+      107,
+      148,
+      150,
+      163,
+      164,
+      169,
+      211,
+      212
+    ],
+    "subTopics": [
+      "As...As Positive Degree Structure",
+      "Comparative Degree & Logical Comparison",
+      "Latin Comparatives Taking 'to' (Not 'than')",
+      "Superlative Degree & Double Superlatives"
+    ],
+    "simpleExplanation": "Comparisons must match the right degree (positive for 1, comparative for 2, superlative for 3+), avoid double comparatives/superlatives, and compare logically equivalent things.",
+    "structure": "as + Positive + as | Comparative + than | the + Superlative | Superior/Junior/Senior/Prefer + to",
+    "exceptions": "Parallel increase uses 'The + comparative..., the + comparative...' ('The more it rains, the worse the roads become'). Use 'that of / those of' to avoid comparing a thing with a person.",
+    "examples": [
+      "He is senior to me in college.",
+      "Between the two singers, Anita's style is simpler.",
+      "The more it rains, the worse the roads become."
+    ],
+    "commonTrap": "Comparing apples to oranges ('training programme of new coach was better than previous coach' → 'than THAT OF the previous coach').",
+    "memoryTrick": "2 = -er/more | 3+ = the -est/most | -IOR = TO.",
+    "examTip": "SSC Shortcut: Check for 'double degrees' ('more smarter', 'most simplest', 'comparatively better') and 'Latin -ior adjectives' (senior, junior, superior, inferior, prior → always 'to', never 'than').",
+    "relatedTopics": [
+      "Adjectives and Adverbs",
+      "Prepositions"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "voice",
+    "topic": "Voice",
+    "questionCount": 6,
+    "sampleQuestionIds": [
+      40,
+      68,
+      134,
+      217,
+      613,
+      626
+    ],
+    "subTopics": [
+      "Active vs. Passive Voice Structure"
+    ],
+    "simpleExplanation": "Use Active Voice when the subject performs the action and Passive Voice (be + V3) when the subject receives the action.",
+    "structure": "Active: Subject (Doer) + Verb + Object | Passive: Subject (Receiver) + be (is/was/were/been) + V3",
+    "exceptions": "Certain verbs like 'happen', 'occur', 'arrive', 'reach' (intransitive) cannot be used in passive voice.",
+    "examples": [
+      "By the time the committee reviews it, the draft will have been sent.",
+      "They were still overwhelmed by the opponent's tactics.",
+      "The stars will exercise a benign influence."
+    ],
+    "commonTrap": "Dropping 'be' in passive structures ('they had still overwhelmed' → 'were still overwhelmed') or using passive for an active subject.",
+    "memoryTrick": "Ask WHO does it? If the subject does it → Active; if done TO the subject → Passive (be + V3).",
+    "examTip": "SSC Shortcut: Check who is doing the verb! 'The stars will exercise influence' (Active) vs. 'The final draft will have been sent' (Passive).",
+    "relatedTopics": [
+      "Tenses",
+      "Verb"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "miscellaneous",
+    "topic": "Miscellaneous",
+    "questionCount": 73,
+    "sampleQuestionIds": [
+      26,
+      34,
+      73,
+      76,
+      113,
+      136,
+      138,
+      178,
+      180,
+      187,
+      195,
+      210
+    ],
+    "subTopics": [
+      "Confusing Words & Idiomatic Usage",
+      "Indirect Questions & Word Order",
+      "No Error / Sentence Verification",
+      "Spelling Errors in Context",
+      "Superfluous / Redundant Expressions"
+    ],
+    "simpleExplanation": "Covers high-frequency SSC error patterns including superfluous/redundant words, indirect question word order, confusing word pairs, contextual spelling, and verifying 'No Error' sentences.",
+    "structure": "Indirect Question: Wh-word + Subject + Verb (NOT Wh + Verb + Subject) | Avoid Redundancy",
+    "exceptions": "When all 4 parts follow every grammatical rule cleanly and idiomatically, don't force an error — choose 'No Error' confidently!",
+    "examples": [
+      "He repeated the instructions (not repeated again).",
+      "They are building a centre where scientists will conduct studies.",
+      "The pillows complement the colors of the sofa."
+    ],
+    "commonTrap": "Confusing homophones/paronyms like 'compliment/complement', 'affect/effect', 'principal/principle', 'curve/curb'.",
+    "memoryTrick": "No Double Meaning (Return ≠ back, Blunder ≠ mistake, Repeat ≠ again).",
+    "examTip": "SSC Shortcut: Beware of classic redundancies — 'return back', 'repeat again', 'blunder mistake', 'revert back', 'forbid...not' — and never invert indirect questions ('where scientists will conduct').",
+    "relatedTopics": [
+      "Prepositions",
+      "Verb",
+      "Conjunctions",
+      "Adjectives and Adverbs"
+    ]
+  }
+]
